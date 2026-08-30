@@ -129,3 +129,19 @@ change(x, person);
 console.log(x);
 console.log(person.name);
 
+//question : 14 -> output?
+(function (x) {
+    return function (y) {
+        console.log(x);
+    }(2);
+})(1);             
+
+//question : 15 -> output?
+var x = 21;
+
+var fun = function () {
+    console.log(x);
+    var x = 20;
+};
+
+fun();                     //undefined
